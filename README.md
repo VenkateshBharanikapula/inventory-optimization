@@ -171,7 +171,7 @@ Includes:
 ## Repository Structure
 
 ```
-03_inventory_optimization/
+inventory_optimization/
 ├── data/
 │   ├── raw/
 │   └── processed/
