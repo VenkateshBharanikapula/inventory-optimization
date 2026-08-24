@@ -26,4 +26,4 @@
 ## KPI Targets (baseline from model)
 - Understock Rate: 78.6%
 - Overstock Rate: 0.9%
-- Total Reorder Requirement: 1,055,849
+- Total Reorder Requirement: 1,055,849 
