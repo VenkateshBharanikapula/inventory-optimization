@@ -20,4 +20,4 @@ out_path = r"C:\Projects\03_inventory_optimization\reports\risk_summary.png"
 plt.savefig(out_path, dpi=200)
 print("Saved:", out_path)
 
-plt.show()
+plt.show() 
