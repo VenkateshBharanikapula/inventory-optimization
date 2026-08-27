@@ -12,4 +12,4 @@ top20 = (
 )
 
 top20.to_csv(out_path, index=False)
-print("Saved:", out_path) 
+print("Saved:", out_path)
