@@ -221,4 +221,4 @@ This framework demonstrates how inventory analytics can:
 
 ---
 
-This project represents a complete end-to-end inventory analytics solution suitable for retail or supply chain environments.
+This project represents a complete end-to-end inventory analytics solution suitable for retail or supply chain environments. 
